@@ -1,4 +1,4 @@
-Welcome to the ideal-telegram wiki!
+![Fun Wiki Butterfly](https://d33wubrfki0l68.cloudfront.net/4f6939b6c203195133907e24da9964fa9afa4a68/3724c/assets/images/tool-icons/wikijs.png)Welcome to the ideal-telegram wiki!
 
 Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.
 
